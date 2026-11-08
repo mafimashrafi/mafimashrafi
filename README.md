@@ -62,6 +62,7 @@ I'm a **CS Graduate** who got tired of half-finished projects and vague goals. N
 ![Pillow](https://img.shields.io/badge/Pillow-E8871E?style=flat-square&logo=python&logoColor=1A0F00)
 ![matplotlib](https://img.shields.io/badge/matplotlib-e08a30?style=flat-square&logo=plotly&logoColor=black) 
 ![seaborn](https://img.shields.io/badge/seaborn-e08a30?style=flat-square&logo=python&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-e08a30?style=flat-square&logo=streamlit&logoColor=black)
 
 </td>
 <td valign="top">
@@ -71,6 +72,7 @@ I'm a **CS Graduate** who got tired of half-finished projects and vague goals. N
 ![MLflow](https://img.shields.io/badge/MLflow-8c5a1a?style=flat-square&logo=mlflow&logoColor=white)
 ![DVC](https://img.shields.io/badge/DVC-8c5a1a?style=flat-square&logo=dvc&logoColor=white)
 ![DagsHub](https://img.shields.io/badge/DagsHub-8c5a1a?style=flat-square&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-8c5a1a?style=flat-square&logo=githubactions&logoColor=white)
 
 </td>
 </tr>
