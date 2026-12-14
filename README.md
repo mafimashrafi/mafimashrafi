@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.svg" alt="Hey, this is Mashrafi Rahman" width="100%" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=14&duration=2200&pause=1000&color=1E90FF&center=true&vCenter=true&width=640&height=60&lines=Hey%2C+this+is+Mashrafi+Rahman;Ships+AI;From+Raw+Data+to+Prod;Wires+LLMs+into+Real-World;Turning+Curiosity+into+Working+Code" alt="Typing SVG" />
 </p>
 
 
