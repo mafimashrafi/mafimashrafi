@@ -12,7 +12,11 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2400&pause=1200&color=1E90FF&background=EFF7FF&center=true&vCenter=true&width=760&height=42&lines=CS+graduate+%C2%B7+AI%2FML+engineer;NLP+%C2%B7+Computer+Vision+%C2%B7+Bioinformatics;proof+in+pinned+repos+below+%E2%86%93;Open+To;MLOps+%C2%B7+AI+Engineering+%C2%B7+MLE+%C2%B7+Data+Scientist" alt="About Me Dynamic SVG" />
 </p>
 
-I'm a **CS Graduate** who got tired of half-finished projects and vague goals. Now I build things end-to-end — from raw data to deployed models. My work spans **NLP**, **ML/AI** **bioinformatics ML**, **computer vision**, and full-stack tools.
+I'm a **CS graduate** building machine learning systems that work outside
+the notebook. My work spans **NLP**, **computer vision**, and **bioinformatics ML**,
+paired with **full-stack tooling** so models become things people can use.
+I'm looking for **ML engineering and research roles** where I can own a
+problem from data to deployment. The repos below are the best place to see how I work.
 
 ---
 
