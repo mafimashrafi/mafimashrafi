@@ -22,40 +22,21 @@ problem from data to deployment. The repos below are the best place to see how I
 
 <img src="stack-orbit.svg" width="100%" alt="Tech stack as a solar system" />
 
-## 📬 Reach Out
-
-<table align="center">
-<tr>
-<td align="center" bgcolor="#1A0F00">
-
-**🐙 GitHub**
-<br/>
-[mafimashrafi](https://github.com/mafimashrafi)
-
-</td>
-<td align="center" bgcolor="#5C2E0E">
-
-**💼 LinkedIn**
-<br/>
-[Mashrafi Rahman](https://www.linkedin.com/in/mashrafi-rahman-mafi)
-
-</td>
-<td align="center" bgcolor="#E8871E">
-
-**📧 Gmail**
-<br/>
-[mashrafirahman75@gmail.com](mailto:mashrafirahman75@gmail.com)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
----
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=mafimashrafi&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/aqua-tank?username=mafimashrafi&mode=dark&v=2026-11-11" width="100%" alt="Mashrafi Rahman's repositories as an aquarium" />
 </picture>
 
 <sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
+
+## Reach Out
+
+<div align="center">
+
+`open_to: ML engineering · research · collaboration`
+
+<a href="https://github.com/mafimashrafi"><img src="https://img.shields.io/badge/GitHub-mafimashrafi-0f172a?style=for-the-badge&logo=github&logoColor=60a5fa&labelColor=050810" /></a>
+<a href="https://www.linkedin.com/in/mashrafi-rahman-mafi"><img src="https://img.shields.io/badge/LinkedIn-Mashrafi_Rahman-0f172a?style=for-the-badge&logo=linkedin&logoColor=60a5fa&labelColor=050810" /></a>
+<a href="mailto:mashrafirahman75@gmail.com"><img src="https://img.shields.io/badge/Gmail-Say_hi-0f172a?style=for-the-badge&logo=gmail&logoColor=60a5fa&labelColor=050810" /></a>
+
+</div>
