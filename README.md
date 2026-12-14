@@ -1,12 +1,9 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0500,50:5c2e0e,100:1a0f00&height=200&section=header&text=Mashrafi%20Rahman&fontSize=52&fontColor=f2b705&fontAlignY=38&desc=ML%20Engineer%20%7C%20AI%20Enthusiast%20%7C%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
-</div>
-<br/>
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mashrafi Rahman</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=E8871E&center=true&vCenter=true&width=600&lines=Turning+data+into+decisions.;Building+models+that+actually+work.;Quality+over+streaks.+%F0%9F%94%A5)](https://git.io/typing-svg)
 
-</div>
+<img src="https://github.com/user-attachments/assets/ea5f868c-2644-4938-9936-dc181aeac290" alt="Banner" width="100%" />
+
+
 
 ---
 
