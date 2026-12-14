@@ -25,55 +25,46 @@ I'm a **CS Graduate** who got tired of half-finished projects and vague goals. N
 
 ## 🛠️ Tech Stack
 
-<table align="center">
-<tr>
-<th align="center" bgcolor="#1A0F00"><font color="#F2B705">Languages & Core</font></th>
-<th align="center" bgcolor="#5C2E0E"><font color="#F2B705">ML / AI</font></th>
-<th align="center" bgcolor="#E8871E"><font color="#1A0F00">Data & Vision</font></th>
-<th align="center" bgcolor="#e8a51e"><font color="#21201e">MLOps & Cloud</font></th>
-</tr>
-<tr>
-<td valign="top">
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-1A0F00?style=flat-square&logo=python&logoColor=F2B705)
-![SQL](https://img.shields.io/badge/SQL-1A0F00?style=flat-square&logo=mysql&logoColor=F2B705)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=F5C242) 
-![C++](https://img.shields.io/badge/C++-0d0d0d?style=flat-square&logo=cplusplus&logoColor=F5C242)
-![CSS3](https://img.shields.io/badge/CSS3-1A0F00?style=flat-square&logo=css3&logoColor=F2B705)
+**`[ LANGUAGES & CORE ]`**<br>
+![Python](https://img.shields.io/badge/Python-2b211e?style=flat-square&logo=python&logoColor=ffb86c)
+![SQL](https://img.shields.io/badge/SQL-2b211e?style=flat-square&logo=mysql&logoColor=f1fa8c)
+![JavaScript](https://img.shields.io/badge/JavaScript-2b211e?style=flat-square&logo=javascript&logoColor=f1fa8c)
+![C++](https://img.shields.io/badge/C++-2b211e?style=flat-square&logo=cplusplus&logoColor=8be9fd)
+![CSS3](https://img.shields.io/badge/CSS3-2b211e?style=flat-square&logo=css3&logoColor=ff79c6)
 
-</td>
-<td valign="top">
+<br>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-4a2c14?style=flat-square&logo=pytorch&logoColor=F5C242)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-5C2E0E?style=flat-square&logo=tensorflow&logoColor=F2B705)
-![Keras](https://img.shields.io/badge/Keras-5C2E0E?style=flat-square&logo=keras&logoColor=F2B705)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-5C2E0E?style=flat-square&logo=scikit-learn&logoColor=F2B705)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-5C2E0E?style=flat-square&logo=huggingface&logoColor=F2B705)
+**`[ ML / AI ]`**<br>
+![PyTorch](https://img.shields.io/badge/PyTorch-2b211e?style=flat-square&logo=pytorch&logoColor=ff5555)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-2b211e?style=flat-square&logo=tensorflow&logoColor=ffb86c)
+![Keras](https://img.shields.io/badge/Keras-2b211e?style=flat-square&logo=keras&logoColor=ff5555)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-2b211e?style=flat-square&logo=scikitlearn&logoColor=ffb86c)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-2b211e?style=flat-square&logo=huggingface&logoColor=f1fa8c)
 
-</td>
-<td valign="top">
+<br>
 
-![NumPy](https://img.shields.io/badge/NumPy-E8871E?style=flat-square&logo=numpy&logoColor=1A0F00)
-![Pandas](https://img.shields.io/badge/Pandas-E8871E?style=flat-square&logo=pandas&logoColor=1A0F00)
-![OpenCV](https://img.shields.io/badge/OpenCV-E8871E?style=flat-square&logo=opencv&logoColor=1A0F00)
-![Pillow](https://img.shields.io/badge/Pillow-E8871E?style=flat-square&logo=python&logoColor=1A0F00)
-![matplotlib](https://img.shields.io/badge/matplotlib-e08a30?style=flat-square&logo=plotly&logoColor=black) 
-![seaborn](https://img.shields.io/badge/seaborn-e08a30?style=flat-square&logo=python&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-e08a30?style=flat-square&logo=streamlit&logoColor=black)
+**`[ DATA & VISION ]`**<br>
+![NumPy](https://img.shields.io/badge/NumPy-2b211e?style=flat-square&logo=numpy&logoColor=8be9fd)
+![Pandas](https://img.shields.io/badge/Pandas-2b211e?style=flat-square&logo=pandas&logoColor=bd93f9)
+![OpenCV](https://img.shields.io/badge/OpenCV-2b211e?style=flat-square&logo=opencv&logoColor=50fa7b)
+![Pillow](https://img.shields.io/badge/Pillow-2b211e?style=flat-square&logo=python&logoColor=8be9fd)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-2b211e?style=flat-square&logo=plotly&logoColor=ffb86c)
+![Seaborn](https://img.shields.io/badge/Seaborn-2b211e?style=flat-square&logo=python&logoColor=50fa7b)
+![Streamlit](https://img.shields.io/badge/Streamlit-2b211e?style=flat-square&logo=streamlit&logoColor=ff5555)
 
-</td>
-<td valign="top">
+<br>
 
-![Docker](https://img.shields.io/badge/Docker-8c5a1a?style=flat-square&logo=docker&logoColor=white) 
-![AWS](https://img.shields.io/badge/AWS-8c5a1a?style=flat-square&logo=amazonwebservices&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-8c5a1a?style=flat-square&logo=mlflow&logoColor=white)
-![DVC](https://img.shields.io/badge/DVC-8c5a1a?style=flat-square&logo=dvc&logoColor=white)
-![DagsHub](https://img.shields.io/badge/DagsHub-8c5a1a?style=flat-square&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-8c5a1a?style=flat-square&logo=githubactions&logoColor=white)
+**`[ MLOPS & CLOUD ]`**<br>
+![Docker](https://img.shields.io/badge/Docker-2b211e?style=flat-square&logo=docker&logoColor=8be9fd)
+![AWS](https://img.shields.io/badge/AWS-2b211e?style=flat-square&logo=amazonaws&logoColor=ffb86c)
+![MLflow](https://img.shields.io/badge/MLflow-2b211e?style=flat-square&logo=mlflow&logoColor=8be9fd)
+![DVC](https://img.shields.io/badge/DVC-2b211e?style=flat-square&logo=dvc&logoColor=bd93f9)
+![DagsHub](https://img.shields.io/badge/DagsHub-2b211e?style=flat-square&logo=github&logoColor=f8f8f2)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2b211e?style=flat-square&logo=githubactions&logoColor=8be9fd)
 
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
