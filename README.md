@@ -1,25 +1,16 @@
-<p align="center">
+<div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=14&duration=2200&pause=1000&color=1E90FF&center=true&vCenter=true&width=640&height=60&lines=Hey%2C+this+is+Mashrafi+Rahman;Ships+AI;From+Raw+Data+to+Prod;Wires+LLMs+into+Real-World;Turning+Curiosity+into+Working+Code" alt="Typing SVG" />
-</p>
-
-
-<img src="https://github.com/user-attachments/assets/ea5f868c-2644-4938-9936-dc181aeac290" alt="Banner" width="100%" />
-
-
+  <br>
+  <img src="https://github.com/user-attachments/assets/ea5f868c-2644-4938-9936-dc181aeac290" alt="Banner" width="100%" />
+</div>
 
 ---
 
-## 🧠 About Me
+## About Me
 
-```python
-mashrafi = {
-    "name"       : "Mashrafi Rahman",
-    "university" : "BRAC University",
-    "focus"      : ["Machine Learning", "Deep Learning", "NLP", "Computer Vision"],
-    "currently"  : "Working in bursts, not for the sake of a streak.",
-    "motto"      : "Always exploring and shaping what brings me joy.",
-}
-```
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=14&duration=2400&pause=1200&color=1E90FF&background=EFF7FF&center=true&vCenter=true&width=760&height=42&lines=CS+graduate+%C2%B7+AI%2FML+engineer;NLP+%C2%B7+Computer+Vision+%C2%B7+Bioinformatics;proof+in+pinned+repos+below+%E2%86%93;Open+To;MLOps+%C2%B7+AI+Engineering+%C2%B7+MLE+%C2%B7+Data+Scientist" alt="About Me Dynamic SVG" />
+</p>
 
 I'm a **CS Graduate** who got tired of half-finished projects and vague goals. Now I build things end-to-end — from raw data to deployed models. My work spans **NLP**, **ML/AI** **bioinformatics ML**, **computer vision**, and full-stack tools.
 
