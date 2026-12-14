@@ -59,45 +59,6 @@ I'm a **CS Graduate** who got tired of half-finished projects and vague goals. N
 
 </div>
 
----
-
-## 🎯 Currently Focused On
-
-<table align="center">
-<tr>
-<td valign="top" width="50%">
-
-**📖 Learning**
-<br/>
-MLOps and the hardware side of ML engineering, alongside deep ML fundamentals
-
-</td>
-<td valign="top" width="50%">
-
-**🧪 Exploring**
-<br/>
-ML research: reading papers regularly and keeping notes on them
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-**🌐 Building**
-<br/>
-Consistently, and still working toward a project that stands out
-
-</td>
-<td valign="top" width="50%">
-
-**🧩 Problem Solving**
-<br/>
-Sharpening my fundamentals daily with C++ and Python
-
-</td>
-</tr>
-</table>
-
 ## 📬 Reach Out
 
 <table align="center">
