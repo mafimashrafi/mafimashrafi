@@ -90,9 +90,9 @@ I'm a **CS Graduate** who got tired of half-finished projects and vague goals. N
 <div align="center">
 
 ---
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/aqua-tank?username=mafimashrafi&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/aqua-tank?username=mafimashrafi&mode=dark&v=2026-11-11" width="100%" alt="Mashrafi Rahman's repositories as an aquarium" />
+</picture>
 
-*Thanks for stopping by!*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0f00,50:5c2e0e,100:0a0500&height=100&section=footer" width="100%"/>
-
-</div>
+<sub>Every fish is one of my repositories; the big ones have the most stars.</sub>
