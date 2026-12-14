@@ -1,4 +1,6 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Mashrafi Rahman</h1>
+<p align="center">
+  <img src="./header.svg" alt="Hey, this is Mashrafi Rahman" width="100%" />
+</p>
 
 
 <img src="https://github.com/user-attachments/assets/ea5f868c-2644-4938-9936-dc181aeac290" alt="Banner" width="100%" />
