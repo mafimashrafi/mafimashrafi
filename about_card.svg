@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 310" width="780" height="310">
+  
+  <rect x="2" y="2" width="776" height="306" rx="8" fill="#79BAEC" stroke="#1E90FF" stroke-width="2.5" />
+
+  
+  <rect x="3" y="3" width="774" height="28" rx="7" fill="#68AEE0" />
+  <circle cx="18" cy="17" r="4.5" fill="#DC2626" />
+  <circle cx="32" cy="17" r="4.5" fill="#EAB308" />
+  <circle cx="46" cy="17" r="4.5" fill="#16A34A" />
+  <text x="390" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#0F2942" text-anchor="middle">mashrafi.json — Visual Studio Code</text>
+
+  
+  <rect x="3" y="31" width="774" height="26" fill="#8CC6F2" />
+  <rect x="12" y="33" width="142" height="24" rx="4" fill="#EAF5FE" stroke="#1E90FF" stroke-width="1.5" />
+  <text x="22" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="bold" fill="#0F2942">{ } mashrafi.json</text>
+
+  
+  <rect x="3" y="57" width="774" height="20" fill="#DCEFFC" />
+  <text x="16" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#1E40AF">mafimashrafi &gt; profile &gt; mashrafi.json</text>
+
+  
+  <rect x="12" y="82" width="756" height="194" rx="4" fill="#DCEFFC" stroke="#1E90FF" stroke-width="1.5" />
+
+  
+  <rect x="13" y="83" width="34" height="192" rx="3" fill="#C5E4FA" />
+  <line x1="47" y1="83" x2="47" y2="275" stroke="#1E90FF" stroke-width="1" stroke-opacity="0.45" />
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#1E40AF" text-anchor="end">
+    <text x="39" y="103">1</text>
+    <text x="39" y="125">2</text>
+    <text x="39" y="147">3</text>
+    <text x="39" y="169">4</text>
+    <text x="39" y="191">5</text>
+    <text x="39" y="213">6</text>
+    <text x="39" y="235">7</text>
+    <text x="39" y="257">8</text>
+  </g>
+
+  
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+    <text x="58" y="103" fill="#854D0E">mashrafi <tspan fill="#9E2A5B">=</tspan> <tspan fill="#9E2A5B">{</tspan></text>
+
+    <text x="76" y="125" fill="#854D0E">"name"<tspan fill="#9E2A5B">:</tspan> "Mashrafi Rahman"<tspan fill="#9E2A5B">,</tspan></text>
+
+    <text x="76" y="147" fill="#854D0E">"university"<tspan fill="#9E2A5B">:</tspan> "BRAC University"<tspan fill="#9E2A5B">,</tspan></text>
+
+    <text x="76" y="169" fill="#854D0E">"focus"<tspan fill="#9E2A5B">:</tspan> <tspan fill="#9E2A5B">[</tspan>"Machine Learning"<tspan fill="#9E2A5B">,</tspan> "Deep Learning"<tspan fill="#9E2A5B">,</tspan> "NLP"<tspan fill="#9E2A5B">,</tspan> "Computer Vision"<tspan fill="#9E2A5B">]</tspan><tspan fill="#9E2A5B">,</tspan></text>
+
+    <text x="76" y="191" fill="#854D0E">"currently"<tspan fill="#9E2A5B">:</tspan> "Working in bursts, not for the sake of a streak."<tspan fill="#9E2A5B">,</tspan></text>
+
+    <text x="76" y="213" fill="#854D0E">"motto"<tspan fill="#9E2A5B">:</tspan> "Always exploring and shaping what brings me joy."</text>
+
+    <text x="58" y="235" fill="#9E2A5B">}</text>
+  </g>
+
+  
+  <rect x="3" y="281" width="774" height="25" rx="6" fill="#1E90FF" />
+  <text x="16" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#FFFFFF">main*  0 errors  0 warnings</text>
+  <text x="764" y="298" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="end">UTF-8  JSON  Spaces: 2</text>
+</svg>
