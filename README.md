@@ -20,48 +20,7 @@ problem from data to deployment. The repos below are the best place to see how I
 
 ---
 
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**`[ LANGUAGES & CORE ]`**<br>
-![Python](https://img.shields.io/badge/Python-2b211e?style=flat-square&logo=python&logoColor=ffb86c)
-![SQL](https://img.shields.io/badge/SQL-2b211e?style=flat-square&logo=mysql&logoColor=f1fa8c)
-![JavaScript](https://img.shields.io/badge/JavaScript-2b211e?style=flat-square&logo=javascript&logoColor=f1fa8c)
-![C++](https://img.shields.io/badge/C++-2b211e?style=flat-square&logo=cplusplus&logoColor=8be9fd)
-![CSS3](https://img.shields.io/badge/CSS3-2b211e?style=flat-square&logo=css3&logoColor=ff79c6)
-
-<br>
-
-**`[ ML / AI ]`**<br>
-![PyTorch](https://img.shields.io/badge/PyTorch-2b211e?style=flat-square&logo=pytorch&logoColor=ff5555)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2b211e?style=flat-square&logo=tensorflow&logoColor=ffb86c)
-![Keras](https://img.shields.io/badge/Keras-2b211e?style=flat-square&logo=keras&logoColor=ff5555)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-2b211e?style=flat-square&logo=scikitlearn&logoColor=ffb86c)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-2b211e?style=flat-square&logo=huggingface&logoColor=f1fa8c)
-
-<br>
-
-**`[ DATA & VISION ]`**<br>
-![NumPy](https://img.shields.io/badge/NumPy-2b211e?style=flat-square&logo=numpy&logoColor=8be9fd)
-![Pandas](https://img.shields.io/badge/Pandas-2b211e?style=flat-square&logo=pandas&logoColor=bd93f9)
-![OpenCV](https://img.shields.io/badge/OpenCV-2b211e?style=flat-square&logo=opencv&logoColor=50fa7b)
-![Pillow](https://img.shields.io/badge/Pillow-2b211e?style=flat-square&logo=python&logoColor=8be9fd)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-2b211e?style=flat-square&logo=plotly&logoColor=ffb86c)
-![Seaborn](https://img.shields.io/badge/Seaborn-2b211e?style=flat-square&logo=python&logoColor=50fa7b)
-![Streamlit](https://img.shields.io/badge/Streamlit-2b211e?style=flat-square&logo=streamlit&logoColor=ff5555)
-
-<br>
-
-**`[ MLOPS & CLOUD ]`**<br>
-![Docker](https://img.shields.io/badge/Docker-2b211e?style=flat-square&logo=docker&logoColor=8be9fd)
-![AWS](https://img.shields.io/badge/AWS-2b211e?style=flat-square&logo=amazonaws&logoColor=ffb86c)
-![MLflow](https://img.shields.io/badge/MLflow-2b211e?style=flat-square&logo=mlflow&logoColor=8be9fd)
-![DVC](https://img.shields.io/badge/DVC-2b211e?style=flat-square&logo=dvc&logoColor=bd93f9)
-![DagsHub](https://img.shields.io/badge/DagsHub-2b211e?style=flat-square&logo=github&logoColor=f8f8f2)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2b211e?style=flat-square&logo=githubactions&logoColor=8be9fd)
-
-</div>
+<img src="stack-orbit.svg" width="100%" alt="Tech stack as a solar system" />
 
 ## 📬 Reach Out
 
