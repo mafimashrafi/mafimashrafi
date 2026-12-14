@@ -1,17 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 70" width="960" height="70">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 60" width="640" height="60">
   <style>
-    
     .line {
-      font-family: 'Press Start 2P', monospace;
-      font-size: 15px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
       text-anchor: middle;
       dominant-baseline: middle;
+      fill: #DC2626;
       opacity: 0;
     }
-    .shadow { fill: #0f172a; }
-    .main   { fill: #38bdf8; }
 
-    /* 5 lines × 3s each = 15s loop */
     .l1 { animation: fadeRise 15s infinite 0s; }
     .l2 { animation: fadeRise 15s infinite 3s; }
     .l3 { animation: fadeRise 15s infinite 6s; }
@@ -19,29 +18,15 @@
     .l5 { animation: fadeRise 15s infinite 12s; }
 
     @keyframes fadeRise {
-      0%, 2%    { opacity: 0; transform: translateY(8px); }
+      0%, 2%    { opacity: 0; transform: translateY(10px); }
       6%, 16%   { opacity: 1; transform: translateY(0px); }
-      20%, 100% { opacity: 0; transform: translateY(-6px); }
+      20%, 100% { opacity: 0; transform: translateY(-8px); }
     }
   </style>
 
-  
-  <text x="483" y="38" class="line shadow l1">Hey, this is Mashrafi Rahman</text>
-  <text x="480" y="35" class="line main l1">Hey, this is Mashrafi Rahman</text>
-
-  
-  <text x="483" y="38" class="line shadow l2">Ships AI</text>
-  <text x="480" y="35" class="line main l2">Ships AI</text>
-
-  
-  <text x="483" y="38" class="line shadow l3">From raw data to prod</text>
-  <text x="480" y="35" class="line main l3">From raw data to prod</text>
-
-  
-  <text x="483" y="38" class="line shadow l4">Wires LLMs into real-world tools</text>
-  <text x="480" y="35" class="line main l4">Wires LLMs into real-world tools</text>
-
-  
-  <text x="483" y="38" class="line shadow l5">Turns curiosity into working code</text>
-  <text x="480" y="35" class="line main l5">Turns curiosity into working code</text>
+  <text x="320" y="32" class="line l1">Hey, this is Mashrafi Rahman</text>
+  <text x="320" y="32" class="line l2">Ships AI</text>
+  <text x="320" y="32" class="line l3">From raw data to prod</text>
+  <text x="320" y="32" class="line l4">Wires LLMs into real-world tools</text>
+  <text x="320" y="32" class="line l5">Turns curiosity into working code</text>
 </svg>
